@@ -1,18 +1,19 @@
+### Isaac William Lumato
+**Full-Stack Software Engineer — Dar es Salaam, Tanzania**
 
-<h1 class="center">Hi 👋, I am Isaac William Lumato  ✨Lumato✨</h1>
+I design and build production web applications, backend APIs, and custom business systems—from logistics platforms and inventory management tools to modern corporate websites.
 
-### ABOUT ME
+#### Core Stack
+* **Frontend:** JavaScript, React, Next.js, HTML5, CSS3
+* **Backend:** Node.js, Ruby on Rails, REST APIs
+* **Database & Deployment:** PostgreSQL, Supabase, Vercel, Netlify
 
-- 👯 Looking for opportunities
-- 💬 Ask me about Code, Football, Gaming
-- 😄 Pronouns: He/Him
+#### Selected Work
+* **[KingDao Logistics (`kingDaoApp`)](https://github.com/isaka-lumato/kingDaoApp)** — Full-stack logistics web platform built for operational tracking and client workflows.
+* **[Hardware Inventory (`hardwareInventory`)](https://github.com/isaka-lumato/hardwareInventory)** — Inventory and stock management system for tracking hardware items and sales.
+* **[Briva (`Briva`)](https://github.com/isaka-lumato/Briva)** — Production corporate web application deployed at [briva.co.tz](https://briva.co.tz).
+* **[Book-a-Dev API (`book-a-dev-api`)](https://github.com/isaka-lumato/book-a-dev-api)** — Ruby on Rails backend API powering developer booking and scheduling.
 
-
- <h3 align="center">GitHub Statistics:</h3>
-<h1 align="center">isaka-lumato</h1>
-<p align="center">&nbsp;<img src="https://github-readme-stats.vercel.app/api?username=isaka-lumato&show_icons=true&locale=en" alt="isaka-lumato
-" /></p>
-
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=isaka-lumato&theme=radical" alt="isaka-lumato" /></p> 
-
-
+#### Contact
+* **Email:** isakawilly10@gmail.com
+* **LinkedIn:** [linkedin.com/in/isaka-william-90773020b](https://www.linkedin.com/in/isaka-william-90773020b/)
